@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>FLOW — AI Media Operating System | Видео-презентация</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000000;
+            color: #e0e0e0;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+        }
+        .video-wrapper {
+            background: #0a0c10;
+            border-radius: 28px;
+            border: 1px solid rgba(0, 255, 179, 0.2);
+            overflow: hidden;
+            box-shadow: 0 20px 40px -20px rgba(0,0,0,0.8);
+        }
+        video {
+            width: 100%;
+            display: block;
+            background: #000;
+        }
+        .info {
+            padding: 28px 32px;
+            background: rgba(10, 20, 15, 0.4);
+            border-top: 1px solid rgba(0, 255, 179, 0.2);
+        }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 12px;
+            background: rgba(0, 255, 179, 0.1);
+            border: 1px solid rgba(0, 255, 179, 0.3);
+            border-radius: 40px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            color: #00ffb3;
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+        .accent {
+            color: #00ffb3;
+        }
+        .desc {
+            color: #aaa;
+            margin-bottom: 20px;
+            max-width: 80%;
+        }
+        .link-btn {
+            display: inline-block;
+            background: none;
+            border: 1px solid rgba(0, 255, 179, 0.4);
+            border-radius: 40px;
+            padding: 8px 20px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            color: #00ffb3;
+            text-decoration: none;
+            transition: 0.2s;
+            margin-top: 8px;
+        }
+        .link-btn:hover {
+            background: rgba(0, 255, 179, 0.1);
+            border-color: #00ffb3;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            color: #555;
+        }
+        @media (max-width: 750px) {
+            .info { padding: 20px; }
+            .desc { max-width: 100%; }
+            h1 { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="video-wrapper">
+        <video controls preload="metadata" poster="">
+            <source src="Flow_compressed.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео. Вы можете скачать файл по ссылке ниже.
+        </video>
+        <div class="info">
+            <div class="badge">⚡ FLOW — AI MEDIA OS</div>
+            <h1>FLOW <span class="accent">COMMAND CENTER</span></h1>
+            <div class="desc">
+                Демонстрация операционной системы для управления контентом на 100+ аккаунтах.<br>
+                6 слоёв, 12 AI-агентов, матрица аккаунтов, контент-план, антибан, аналитика, эволюция.
+            </div>
+            <a href="Flow_compressed.mp4" download class="link-btn">📎 Скачать видео (MP4)</a>
+        </div>
+    </div>
+    <div class="footer">
+        FLOW AI Media Operating System — прототип, готовый к внедрению<br>
+        <span style="color:#333;">© 2026 FLOW Team</span>
+    </div>
+</div>
+</body>
+</html>
